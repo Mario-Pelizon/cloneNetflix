@@ -40,5 +40,5 @@ O projeto é apresentado como estudo de interface. O código original não tinha
 
 ## Manutenção posterior
 
-Os ajustes de manutenção foram feitos em dezembro de 2026, sem alterar a data histórica do exercício. Foram corrigidos o dimensionamento das vitrines e do vídeo, navegação por âncoras e apresentação móvel, com controles do carrossel, pausa do destaque e aviso para ações demonstrativas. Quatro cenas fictícias geradas foram acrescentadas às imagens originais.
+Os ajustes de manutenção foram feitos em dezembro de 2026, sem alterar a data histórica do exercício. Foram corrigidos o dimensionamento das vitrines e do vídeo, navegação por âncoras e apresentação móvel, com controles do carrossel, pausa do destaque e aviso para ações demonstrativas. Quatro cenas fictícias de exemplo foram acrescentadas às imagens originais.
 
