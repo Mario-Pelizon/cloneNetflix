@@ -11,3 +11,7 @@ Este aviso não concede direitos sobre esses materiais. Uma publicação como c�
 ## jQuery
 
 A revisão do portfólio atualizou a biblioteca local para jQuery 3.7.1, preservando o caminho do arquivo e o histórico anterior. Distribuição oficial: https://code.jquery.com/jquery-3.7.1.min.js. Licença MIT: https://jquery.org/license/.
+
+## Novos exemplos locais
+
+A folha clone_netflix/images/cenas-exemplo.png reúne quatro imagens de exemplo utilizadas nesta manutenção. As mídias originais e seus avisos permanecem preservados. Os GIFs externos continuam sujeitos à disponibilidade do provedor.

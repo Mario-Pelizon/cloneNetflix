@@ -214,3 +214,20 @@ section.vitrine .vitrine-flex{
 @media screen and (max-width: 768px){
 	.menu-header{display: none;}
 }
+/* Ajustes pontuais de manutenção; estrutura e tema originais preservados. */
+html{scroll-behavior:smooth}body{color:#fff;font-family:Helvetica,Arial,sans-serif}
+button{font:inherit;cursor:pointer}a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+#video-destaque{width:100%;height:100%;object-fit:cover;min-width:0;min-height:0}
+.texto-destaque{max-width:760px;margin-right:4%}.texto-destaque h2{color:#fff;font-size:48px}.texto-destaque p{font-size:22px}
+.texto-destaque button{background:rgba(100,100,100,.65);border:0;color:#fff;padding:8px 24px;font-size:20px;margin:0 15px 10px 0}.texto-destaque button:hover{background:#fff;color:#111}
+#demo-status{position:absolute;bottom:20px;left:4%;right:4%;z-index:3;color:#fff;font-size:16px}
+.vitrine-heading{margin:26px 4% 12px;font-size:22px;scroll-margin-top:12px}
+section.vitrine .vitrine-flex{width:92%;margin:0 4%;position:relative;display:flex;gap:8px}
+.vitrine-single-banner{padding:0;aspect-ratio:16/9;min-width:0;float:none;flex:0 0 16%;position:relative}
+.vitrine-wraper{border-radius:3px;transition:transform .2s ease;overflow:hidden}.vitrine-wraper:hover{transform:scale(1.04)}
+.cena-exemplo{background-image:url('../images/cenas-exemplo.png');background-size:200% 200%}.cena-exemplo span{position:absolute;bottom:0;left:0;right:0;padding:20px 8px 8px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-size:13px}
+.slick-slider{position:relative;touch-action:pan-y}section.vitrine .vitrine-flex.slick-initialized{display:block}.slick-list{position:relative;overflow:hidden;margin:0 -4px;padding:0}.slick-track{position:relative;display:flex;align-items:stretch}.slick-slide{position:relative;min-height:1px;margin:0 4px;flex:none}.slick-slide[aria-hidden=true]{visibility:visible}
+.carousel-arrow{position:absolute;top:0;bottom:0;z-index:5;width:28px;background:rgba(0,0,0,.65);border:0;color:white;font-size:32px}.carousel-arrow.previous{left:0}.carousel-arrow.next{right:0}.carousel-arrow.slick-disabled{opacity:.25;cursor:default}
+@media(max-width:768px){section.destaque{height:500px}.texto-destaque{margin-top:65px}.texto-destaque h2{font-size:36px}.texto-destaque h3{font-size:24px}.texto-destaque p{font-size:18px}.texto-destaque a,.texto-destaque button{font-size:16px;padding:10px 14px}.vitrine-heading{font-size:18px}.header-right{margin-top:4px}.header-right i{margin:0 5px}}
+@media(max-width:380px){.header-right>a,.header-right>.icon-gift{display:none}.texto-destaque h2{font-size:30px}.cena-exemplo span{font-size:11px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}

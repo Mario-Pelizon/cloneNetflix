@@ -8,19 +8,19 @@
 	<link href="https://netdna.bootstrapcdn.com/font-awesome/3.2.1/css/font-awesome.css" rel="stylesheet">
 	<link href="css/style.css" rel="stylesheet" type="text/css">
 </head>
-<body>
+<body id="inicio">
 
 	<header>
 		<div class="center">
 			<div class="header-left">
-				<a href=""><img src="images/logo_netflix.png" alt="Netflix — estudo de interface" /></a>
+				<a href="#inicio"><img src="images/logo_netflix.png" alt="Netflix — estudo de interface" /></a>
 				<div class="menu-header">
 					<ul>
-						<li><a href="">Início</a></li>
-						<li><a href="">Séries</a></li>
-						<li><a href="">Filmes</a></li>
-						<li><a href="">Adicionados Recentemente</a></li>
-						<li><a href="">Minha Lista</a></li>
+						<li><a href="#inicio">Início</a></li>
+						<li><a href="#series">Séries</a></li>
+						<li><a href="#filmes">Filmes</a></li>
+						<li><a href="#filmes">Adicionados Recentemente</a></li>
+						<li><a href="#minha-lista">Minha Lista</a></li>
 					</ul>
 				</div><!--menu-header-->
 			</div><!--header-left-->
@@ -29,7 +29,7 @@
 				<div class="search">
 					<i class="icon-search"></i>
 				</div><!--search-->
-				<a href="">INFANTIL</a>
+				<a href="#series">INFANTIL</a>
 				<i class="icon-gift"></i>
 				<div class="notifications">
 					<div class="circle-notifications">
@@ -45,21 +45,22 @@
 
 	<section class="destaque">
 
-	<video autoplay muted loop id="video-destaque">
+	<video autoplay muted loop playsinline preload="metadata" poster="images/banner.jpg" id="video-destaque">
 	  <source src="images/arrow.mp4" type="video/mp4">
-	  Your browser does not support HTML5 video.
+	  Seu navegador não suporta vídeo. A imagem de destaque continua disponível.
 	</video>
 
 		<div class="overlay"></div><!--overlay-->
 		<div class="texto-destaque">
-			<h2>Lorem Ipsum</h2>
-			<h3>Assita a 9 temporada completa agora!</h3>
-			<p>Aqui vai a descrição completa da minha série ou filme.</p>
+			<h2>Projeto Netflix</h2>
+			<h3>Uma vitrine para explorar interfaces.</h3>
+			<p>Estudo de HTML, CSS e JavaScript com carrosséis e conteúdo demonstrativo.</p>
 			<br />
-			<a href=""><i class="icon-play"></i> Assistir</a>
-			<a href=""><i class="icon-play"></i> Assistir</a>
-			<a href=""><i class="icon-play"></i> Assistir</a>
+			<button type="button" class="demo-play"><i class="icon-play" aria-hidden="true"></i> Assistir exemplo</button>
+			<a href="#series">Explorar vitrine</a>
+			<button type="button" id="video-toggle" aria-pressed="false">Pausar destaque</button>
 		</div><!--texto-destaque-->
+	<p id="demo-status" role="status" aria-live="polite"></p>
 	</section><!--destaque-->
 
 	<!--
@@ -70,91 +71,91 @@
 	-->
 
 	<section class="vitrine">
-		<div class="vitrine-flex">
+		<h2 class="vitrine-heading" id="series">Séries · exemplos</h2><div class="vitrine-flex" aria-label="Séries · exemplos">
 			<div class="vitrine-single-banner">
-				<div class="vitrine-wraper" style="background-image: url('images/arrow.jpg');"></div>
+				<div class="vitrine-wraper" role="img" aria-label="Arrow — imagem demonstrativa original" style="background-image: url('images/arrow.jpg');"></div>
 			</div>
 			<div class="vitrine-single-banner">
-				<div class="vitrine-wraper" style="background-image: url('images/suits.jpeg');"></div>
+				<div class="vitrine-wraper cena-exemplo" role="img" aria-label="Órbita distante — cena fictícia" style="background-position:0% 0%"><span>Órbita distante</span></div>
 			</div>
 			<div class="vitrine-single-banner">
-				<div class="vitrine-wraper" style="background-image: url('images/arrow.jpg');"></div>
+				<div class="vitrine-wraper cena-exemplo" role="img" aria-label="Além das montanhas — cena fictícia" style="background-position:100% 0%"><span>Além das montanhas</span></div>
 			</div>
 				<div class="vitrine-single-banner">
-				<div class="vitrine-wraper" style="background-image: url('images/arrow.jpg');"></div>
+				<div class="vitrine-wraper" role="img" aria-label="Arrow — imagem demonstrativa original" style="background-image: url('images/arrow.jpg');"></div>
 			</div>
 			<div class="vitrine-single-banner">
-				<div class="vitrine-wraper" style="background-image: url('images/suits.jpeg');"></div>
+				<div class="vitrine-wraper cena-exemplo" role="img" aria-label="Noite na cidade — cena fictícia" style="background-position:100% 100%"><span>Noite na cidade</span></div>
 			</div>
 			<div class="vitrine-single-banner">
-				<div class="vitrine-wraper" style="background-image: url('images/arrow.jpg');"></div>
+				<div class="vitrine-wraper cena-exemplo" role="img" aria-label="Órbita distante — cena fictícia" style="background-position:0% 0%"><span>Órbita distante</span></div>
 			</div>
 						<div class="vitrine-single-banner">
-				<div class="vitrine-wraper" style="background-image: url('images/arrow.jpg');"></div>
+				<div class="vitrine-wraper" role="img" aria-label="Arrow — imagem demonstrativa original" style="background-image: url('images/arrow.jpg');"></div>
 			</div>
 			<div class="vitrine-single-banner">
-				<div class="vitrine-wraper" style="background-image: url('images/suits.jpeg');"></div>
+				<div class="vitrine-wraper cena-exemplo" role="img" aria-label="O portal verde — cena fictícia" style="background-position:0% 100%"><span>O portal verde</span></div>
 			</div>
 			<div class="vitrine-single-banner">
-				<div class="vitrine-wraper" style="background-image: url('images/arrow.jpg');"></div>
+				<div class="vitrine-wraper cena-exemplo" role="img" aria-label="Noite na cidade — cena fictícia" style="background-position:100% 100%"><span>Noite na cidade</span></div>
 			</div>
 	</div>	<!--vitrine-flex-->
-			<div class="vitrine-flex">
+			<h2 class="vitrine-heading" id="filmes">Filmes · exemplos</h2><div class="vitrine-flex" aria-label="Filmes · exemplos">
 			<div class="vitrine-single-banner">
-				<div class="vitrine-wraper" style="background-image: url('images/arrow.jpg');"></div>
+				<div class="vitrine-wraper" role="img" aria-label="Arrow — imagem demonstrativa original" style="background-image: url('images/arrow.jpg');"></div>
 			</div>
 			<div class="vitrine-single-banner">
-				<div class="vitrine-wraper" style="background-image: url('images/suits.jpeg');"></div>
+				<div class="vitrine-wraper cena-exemplo" role="img" aria-label="Além das montanhas — cena fictícia" style="background-position:100% 0%"><span>Além das montanhas</span></div>
 			</div>
 			<div class="vitrine-single-banner">
-				<div class="vitrine-wraper" style="background-image: url('images/arrow.jpg');"></div>
+				<div class="vitrine-wraper cena-exemplo" role="img" aria-label="O portal verde — cena fictícia" style="background-position:0% 100%"><span>O portal verde</span></div>
 			</div>
 				<div class="vitrine-single-banner">
-				<div class="vitrine-wraper" style="background-image: url('images/arrow.jpg');"></div>
+				<div class="vitrine-wraper" role="img" aria-label="Arrow — imagem demonstrativa original" style="background-image: url('images/arrow.jpg');"></div>
 			</div>
 			<div class="vitrine-single-banner">
-				<div class="vitrine-wraper" style="background-image: url('images/suits.jpeg');"></div>
+				<div class="vitrine-wraper cena-exemplo" role="img" aria-label="Órbita distante — cena fictícia" style="background-position:0% 0%"><span>Órbita distante</span></div>
 			</div>
 			<div class="vitrine-single-banner">
-				<div class="vitrine-wraper" style="background-image: url('images/arrow.jpg');"></div>
+				<div class="vitrine-wraper cena-exemplo" role="img" aria-label="Além das montanhas — cena fictícia" style="background-position:100% 0%"><span>Além das montanhas</span></div>
 			</div>
 						<div class="vitrine-single-banner">
-				<div class="vitrine-wraper" style="background-image: url('images/arrow.jpg');"></div>
+				<div class="vitrine-wraper" role="img" aria-label="Arrow — imagem demonstrativa original" style="background-image: url('images/arrow.jpg');"></div>
 			</div>
 			<div class="vitrine-single-banner">
-				<div class="vitrine-wraper" style="background-image: url('images/suits.jpeg');"></div>
+				<div class="vitrine-wraper cena-exemplo" role="img" aria-label="Noite na cidade — cena fictícia" style="background-position:100% 100%"><span>Noite na cidade</span></div>
 			</div>
 			<div class="vitrine-single-banner">
-				<div class="vitrine-wraper" style="background-image: url('images/arrow.jpg');"></div>
+				<div class="vitrine-wraper cena-exemplo" role="img" aria-label="Órbita distante — cena fictícia" style="background-position:0% 0%"><span>Órbita distante</span></div>
 			</div>
 	</div>	<!--vitrine-flex-->
-			<div class="vitrine-flex">
+			<h2 class="vitrine-heading" id="minha-lista">Minha lista · demonstração</h2><div class="vitrine-flex" aria-label="Minha lista · demonstração">
 			<div class="vitrine-single-banner">
-				<div class="vitrine-wraper" style="background-image: url('images/arrow.jpg');"></div>
+				<div class="vitrine-wraper" role="img" aria-label="Arrow — imagem demonstrativa original" style="background-image: url('images/arrow.jpg');"></div>
 			</div>
 			<div class="vitrine-single-banner">
-				<div class="vitrine-wraper" style="background-image: url('images/suits.jpeg');"></div>
+				<div class="vitrine-wraper cena-exemplo" role="img" aria-label="O portal verde — cena fictícia" style="background-position:0% 100%"><span>O portal verde</span></div>
 			</div>
 			<div class="vitrine-single-banner">
-				<div class="vitrine-wraper" style="background-image: url('images/arrow.jpg');"></div>
+				<div class="vitrine-wraper cena-exemplo" role="img" aria-label="Noite na cidade — cena fictícia" style="background-position:100% 100%"><span>Noite na cidade</span></div>
 			</div>
 				<div class="vitrine-single-banner">
-				<div class="vitrine-wraper" style="background-image: url('images/arrow.jpg');"></div>
+				<div class="vitrine-wraper" role="img" aria-label="Arrow — imagem demonstrativa original" style="background-image: url('images/arrow.jpg');"></div>
 			</div>
 			<div class="vitrine-single-banner">
-				<div class="vitrine-wraper" style="background-image: url('images/suits.jpeg');"></div>
+				<div class="vitrine-wraper cena-exemplo" role="img" aria-label="Além das montanhas — cena fictícia" style="background-position:100% 0%"><span>Além das montanhas</span></div>
 			</div>
 			<div class="vitrine-single-banner">
-				<div class="vitrine-wraper" style="background-image: url('images/arrow.jpg');"></div>
+				<div class="vitrine-wraper cena-exemplo" role="img" aria-label="O portal verde — cena fictícia" style="background-position:0% 100%"><span>O portal verde</span></div>
 			</div>
 						<div class="vitrine-single-banner">
-				<div class="vitrine-wraper" style="background-image: url('images/arrow.jpg');"></div>
+				<div class="vitrine-wraper" role="img" aria-label="Arrow — imagem demonstrativa original" style="background-image: url('images/arrow.jpg');"></div>
 			</div>
 			<div class="vitrine-single-banner">
-				<div class="vitrine-wraper" style="background-image: url('images/suits.jpeg');"></div>
+				<div class="vitrine-wraper cena-exemplo" role="img" aria-label="Órbita distante — cena fictícia" style="background-position:0% 0%"><span>Órbita distante</span></div>
 			</div>
 			<div class="vitrine-single-banner">
-				<div class="vitrine-wraper" style="background-image: url('images/arrow.jpg');"></div>
+				<div class="vitrine-wraper cena-exemplo" role="img" aria-label="Além das montanhas — cena fictícia" style="background-position:100% 0%"><span>Além das montanhas</span></div>
 			</div>
 	</div>	<!--vitrine-flex-->
 	</section><!--vitrine-->
@@ -162,34 +163,6 @@
 	<script src="jquery.js"></script>
 	<script src="slick.min.js"></script>
 
-	<script>
-		$('.vitrine-flex').slick({
-	dots: false,
-	arrows:false,
-  infinite: false,
-  centerMode: false,
-  speed:1000,
-  slidesToShow: 6,
-      autoplay: true,
-      autoplaySpeed: 3000,
-      pauseOnHover:false,
-        responsive: [
-    {
-      breakpoint: 768,
-      settings: {
-        slidesToShow: 3
-      }
-  }]
-	});
-
-		$('.vitrine-wraper').hover(function(){
-			$(this).css('z-index','1000');
-		})
-
-		$('.vitrine-wraper').mouseout(function(){
-			$(this).css('z-index','0');
-		})
-	</script>
-
+<script src="script.js"></script>
 </body>
 </html>

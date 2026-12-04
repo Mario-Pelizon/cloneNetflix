@@ -4,6 +4,12 @@
 
 Página inspirada na interface da Netflix, com destaque em vídeo, vitrines em carrossel e efeitos de hover.
 
+## Origem e finalidade
+
+**Primeira versão registrada no Git: 18 de dezembro de 2022.** Essa é a data do primeiro commit preservado; o início do desenvolvimento pode ter sido anterior.
+
+Este projeto foi realizado como **aprendizado e teste para desenvolvimentos futuros de projetos e técnicas usados no Masterteacher**, conforme o contexto informado pelo autor. É um exercício independente: não é apresentado como produto oficial, implementação de produção ou comprovação de vínculo com as marcas reproduzidas.
+
 ## O que observar no código
 
 - Composição de cabeçalho, destaque e vitrines.
@@ -30,7 +36,13 @@ A entrada está em [clone_netflix/index.html](clone_netflix/index.html). images/
 
 Não há streaming, autenticação, catálogo remoto, busca funcional ou lista persistente. Os links de navegação são demonstrativos.
 
-O projeto é apresentado como estudo de interface. A presença de bibliotecas ou de um arquivo .php não implica uma aplicação de produção. Não há suíte de testes automatizados nem configuração de build no código original. Veja [docs/VERIFICACAO.md](docs/VERIFICACAO.md).
+O projeto é apresentado como estudo de interface. O código original não tinha suíte de testes ou configuração de build. A manutenção posterior foi verificada em navegador, conforme o relatório. Veja [docs/VERIFICACAO.md](docs/VERIFICACAO.md).
+
+## Manutenção posterior
+
+Os ajustes de manutenção foram feitos em dezembro de 2026, sem alterar a data histórica do exercício. Foram corrigidos o dimensionamento das vitrines e do vídeo, navegação por âncoras e apresentação móvel, com controles do carrossel, pausa do destaque e aviso para ações demonstrativas. Quatro cenas fictícias de exemplo foram acrescentadas às imagens originais.
+
+As imagens locais de demonstração e são usadas como uma folha de quatro quadros via CSS; não representam obras licenciadas de um catálogo real.
 
 ## Direitos e dependências
 
