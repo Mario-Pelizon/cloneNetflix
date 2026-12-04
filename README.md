@@ -40,14 +40,5 @@ O projeto é apresentado como estudo de interface. O código original não tinha
 
 ## Manutenção posterior
 
-Os ajustes de manutenção foram feitos em dezembro de 2026, sem alterar a data histórica do exercício. Foram corrigidos o dimensionamento das vitrines e do vídeo, navegação por âncoras e apresentação móvel, com controles do carrossel, pausa do destaque e aviso para ações demonstrativas. Quatro cenas fictícias de exemplo foram acrescentadas às imagens originais.
+Os ajustes de manutenção foram feitos em dezembro de 2026, sem alterar a data histórica do exercício. Foram corrigidos o dimensionamento das vitrines e do vídeo, navegação por âncoras e apresentação móvel, com controles do carrossel, pausa do destaque e aviso para ações demonstrativas. Quatro cenas fictícias geradas foram acrescentadas às imagens originais.
 
-As imagens locais de demonstração e são usadas como uma folha de quatro quadros via CSS; não representam obras licenciadas de um catálogo real.
-
-## Direitos e dependências
-
-Não foi localizada licença explícita do código autoral. Não foi aplicada uma licença ampla sobre material de terceiros. Netflix, séries, imagens e vídeo conservam os direitos dos respectivos titulares; não há afiliação declarada. Antes de reutilizar comercialmente ou hospedar uma demonstração pública, confirme os direitos de cada recurso. Consulte [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-
----
-
-[Voltar ao portfólio](https://github.com/Mario-Pelizon)
